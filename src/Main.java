@@ -16,7 +16,7 @@ public class Main{
 
         String answer = getRandomWord(words);
 
-        System.out.println("Welcome to Java Wordle!");
+        System.out.println("Welcome to Wordle!");
         System.out.println("Guess the 5-letter word. You have 6 tries.");
         System.out.println("G = correct letter & position");
         System.out.println("Y = correct letter & incorrect position");
